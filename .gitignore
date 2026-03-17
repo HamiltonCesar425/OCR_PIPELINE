@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+.env
+
+# OCR Pipeline outputs
+data/processed/
+
+# Logs
+*.log
